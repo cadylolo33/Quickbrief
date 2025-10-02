@@ -1,0 +1,93 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Tahoma", sans-serif; }
+body { background: #f7f7f7; color: #333; line-height: 1.6; }
+
+/* Navbar */
+.navbar { background: #c62828; color: #fff; padding: 15px 20px; text-align: center; font-size: 1.5rem; font-weight: bold; }
+
+/* News container */
+.news-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: grid;
+  gap: 20px;
+}
+.news-card {
+  background: #fff;
+  border-left: 6px solid #c62828;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.news-card h3 { color: #c62828; margin-bottom: 10px; }
+.news-card p { color: #555; }
+
+/* Footer */
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  background: #ddd;
+  position: sticky;
+  bottom: 0;
+}
+.footer-btn {
+  background: #c62828;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.footer-btn:hover { background: #a91c1c; }
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 8px;
+  position: relative;
+}
+.modal-content input,
+.modal-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.primary-btn {
+  background: #c62828;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+}
+.primary-btn:hover { background: #a91c1c; }
+.close {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (min-width: 600px) { .news-container { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) { .news-container { grid-template-columns: repeat(3, 1fr); } }

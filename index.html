@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News Website</title>
+  <link rel="stylesheet" href="cssnews.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">📰 Quick Brief</div>
+  </header>
+
+  <!-- Main: News -->
+  <main>
+    <section id="newsContainer" class="news-container">
+      <!-- News items appear here -->
+    </section>
+  </main>
+
+  <!-- Footer with Admin buttons -->
+  <footer>
+    <button id="adminSignUpBtn" class="footer-btn">Admin Sign Up</button>
+    <button id="adminLoginBtn" class="footer-btn">Admin Log In</button>
+  </footer>
+
+  <!-- Sign Up Modal -->
+  <div id="signUpModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeSignUp">&times;</span>
+      <h2>Admin Sign Up</h2>
+      <input type="text" id="signUpUser" placeholder="Username">
+      <input type="password" id="signUpPass" placeholder="Password">
+      <button id="signUpSubmit" class="primary-btn">Sign Up</button>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeLogin">&times;</span>
+      <h2>Admin Log In</h2>
+      <input type="text" id="loginUser" placeholder="Username">
+      <input type="password" id="loginPass" placeholder="Password">
+      <button id="loginSubmit" class="primary-btn">Log In</button>
+    </div>
+  </div>
+
+  <!-- Admin Panel: Add News -->
+  <div id="adminPanel" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeAdmin">&times;</span>
+      <h2>Add New News</h2>
+      <input type="text" id="newsTitle" placeholder="News Title">
+      <textarea id="newsContent" placeholder="News Content"></textarea>
+      <button id="addNews" class="primary-btn">Add News</button>
+    </div>
+  </div>
+
+  <script src="jsnews.js"></script>
+</body>
+</html>
